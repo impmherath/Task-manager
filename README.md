@@ -188,17 +188,6 @@ curl -X POST http://localhost:5000/api/tasks \
 
 ---
 
-## Screenshots
-
-Add screenshots of the running application to the `screenshots/` folder and reference them here, e.g.:
-
-```markdown
-![Dashboard View](screenshots/dashboard.png)
-![Task Form](screenshots/task-form.png)
-```
-
----
-
 ## Error Handling
 
 All API responses follow a consistent format:
