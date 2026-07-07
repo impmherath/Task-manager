@@ -52,7 +52,6 @@ task-manager/
 │   ├── js/
 │   │   └── app.js               # Handles all API calls & DOM rendering
 │   └── index.html
-├── screenshots/                  # Add your screenshots here
 ├── .gitignore
 └── README.md
 ```
